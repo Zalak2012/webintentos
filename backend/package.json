@@ -1,0 +1,23 @@
+{
+  "name": "webintentos-backend",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "WebIntentOS Cloudflare Worker Backend Foundation (Phase 2)",
+  "scripts": {
+    "dev": "wrangler dev",
+    "dev:local": "wrangler dev --local",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "d1:migrate:local": "wrangler d1 migrations apply webintentos-db --local",
+    "d1:migrate:remote": "wrangler d1 migrations apply webintentos-db --remote"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3",
+    "wrangler": "^4.170.0"
+  }
+}
