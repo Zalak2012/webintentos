@@ -1,0 +1,29 @@
+name = "webintentos-backend"
+main = "src/index.ts"
+compatibility_date = "2025-05-01"
+
+[vars]
+APP_ENV = "development"
+APP_VERSION = "0.4.0-phase4"
+SUPPORTED_DOMAINS = "testingurl.dev,www.testingurl.dev"
+ALLOWED_ORIGINS = "http://localhost:5173,http://127.0.0.1:5173,https://testingurl.dev,https://www.testingurl.dev"
+ALLOW_DEV_EXTENSION_ORIGINS = "true"
+ALLOWED_EXTENSION_IDS = ""
+CACHE_TTL_SECONDS = "3600"
+CRAWL_MAX_SITEMAPS = "10"
+CRAWL_MAX_URLS = "200"
+CRAWL_MAX_METADATA_PAGES = "40"
+CRAWL_TIMEOUT_MS = "8000"
+WORKERS_AI_MODEL = "@cf/google/gemma-4-26b-a4b-it"
+AI_TIMEOUT_MS = "45000"
+AI_MAX_TOKENS = "1200"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "webintentos-db"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[ai]
+binding = "AI"
+remote = true
